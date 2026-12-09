@@ -12,7 +12,6 @@ This repository contains a **historical public collection** of Nexpell plugins. 
 - Check each plugin's manifest and release notes for its declared core compatibility.
 - No current, repository-wide Nexpell 2.0 plugin compatibility matrix or installable GitHub release is published here.
 - Do not copy plugin folders from the moving `main` branch into a production site. Install only a plugin package explicitly released for the matching core version, using the official plugin manager and its documented backup/update procedure.
-- No unpublished Build 7 source or feature is included by this README update.
 
 ## Licensing
 
