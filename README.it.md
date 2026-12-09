@@ -12,6 +12,10 @@
 
 Una raccolta storica pubblica di estensioni per i siti community Nexpell.
 
+## Sito ufficiale attuale (acquisizione live del 09/12/2026)
+
+![Homepage del sito ufficiale Nexpell acquisita il 09/12/2026](assets/screenshots/nexpell.de-homepage-2026-12-09.png)
+
 ## Panoramica della raccolta
 
 - Moduli per contenuti e community

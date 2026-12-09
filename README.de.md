@@ -12,6 +12,10 @@
 
 Eine historische öffentliche Sammlung von Erweiterungen für Nexpell-Community-Websites.
 
+## Aktuelle offizielle Website (Live-Aufnahme vom 09.12.2026)
+
+![Startseite der offiziellen Nexpell-Website, aufgenommen am 09.12.2026](assets/screenshots/nexpell.de-homepage-2026-12-09.png)
+
 ## Sammlungsübersicht
 
 - Inhalts- und Community-Module

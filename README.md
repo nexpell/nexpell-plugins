@@ -12,6 +12,10 @@
 
 A historical public collection of extensions for Nexpell community websites.
 
+## Current official website (live capture, 2026-12-09)
+
+![Nexpell official website homepage captured on 2026-12-09](assets/screenshots/nexpell.de-homepage-2026-12-09.png)
+
 ## Collection overview
 
 - Content and community modules
