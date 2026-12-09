@@ -1,82 +1,29 @@
-# nexpell – Plugins
+# Nexpell CMS Plugins
 
-Dieses Repository enthält eine Sammlung von modernisierten Plugins für das **nexpell CMS**, entwickelt für Clans, Communities, Vereine und private Projekte.
+<p align="center">
+<table><tr><td align="center" bgcolor="#111318"><img src="assets/brand/nexpell-logo.png" alt="Nexpell" width="360"></td></tr></table>
+<br><img src="assets/brand/nexpell-icon.png" alt="Nexpell icon" width="64">
+</p>
 
-Alle Plugins sind vollständig kompatibel mit der neuen Struktur von nexpell und verwenden:
-- PHP 8.1+
-- Bootstrap 5.3
-- Getrennte Templates (HTML/PHP)
-- Mehrsprachigkeit via `language/`-Ordner (DE, EN, IT)
-- DSGVO-konforme Features (z. B. Counter, Who is Online)
-- Plugin-Installer-Unterstützung
+This repository contains a **historical public collection** of Nexpell plugins. It does not by itself establish compatibility with the current Nexpell 2.0 development line.
 
----
+## Compatibility and installation
 
-## 📦 Verfügbare Plugins
+- Check each plugin's manifest and release notes for its declared core compatibility.
+- No current, repository-wide Nexpell 2.0 plugin compatibility matrix or installable GitHub release is published here.
+- Do not copy plugin folders from the moving `main` branch into a production site. Install only a plugin package explicitly released for the matching core version, using the official plugin manager and its documented backup/update procedure.
+- No unpublished Build 7 source or feature is included by this README update.
 
-| Plugin          | Funktion                                           | Status     			|
-|-----------------|----------------------------------------------------|------------------------|
-| **News**        | Klassisches News-Plugin mit Kategorien             | 🟡 Kommentare inaktiv	|
-| **Blog**        | Einfache Blogeinträge mit optionalem Archiv        | ✅ Stabil   			|
-| **Carousel**    | Bootstrap-Slider für Bilder und Texte              | ✅ Stabil   			|
-| **Clan Rules**  | Anzeige der Clan-/Community-Regeln                 | ✅ Stabil   			|
-| **Userlist**    | Öffentliche Mitgliederliste                        | ✅ Stabil   			|
-| **Lastlogin**   | Zeigt letzte Logins & Aktivitätsstatus             | ✅ Stabil   			|
-| **Partners**    | Partnerlogos und Links                             | ✅ Modular  			|
-| **Sponsors**    | Sponsorenlogos mit Farbe, Link & Text              | ✅ Modular  			|
-| **Gallery**     | Bildergalerie mit Drag & Drop                      | ✅ Umfangreich 		|
-| **About**       | Infoseite mit Sektionen & Bildern                  | ✅ Bootstrap 			|
-| **Pricing**     | Preisboxen mit Featureliste                        | ✅ Marketingfähig 		|
-| **Masterlist**  | CoD-Serverliste mit IP und Status                  | ✅ Gamingfokus 		|
-| **Articles**    | Redaktionelle Artikel inkl. Bewertung & Kommentare | ✅ Vollständig 		|
-| **Counter**     | Besucherzähler (nur Admin, DSGVO-konform)          | ✅ Datenschutz 		|
-| **Who is online**| Anzeige aktiver Nutzer (nur Admin)                | ✅ Datenschutz 		|
-| **Links**       | Empfehlungsliste für externe Ressourcen            | ✅ Klar strukturiert 	|
-| **Entwicklung** | Zeitstrahl der nexpell-Entwicklung                 | ✅ Statisch 			|
+## Licensing
 
----
+This repository currently has no repository-wide license declaration. Check the notices included with each plugin and third-party component; do not assume that one license applies to the whole collection.
 
-## 🛠 Installation
+## Links
 
-1. **Plugin-Installer** im Adminbereich öffnen (`admincenter.php?site=admin_plugin_installer`)
-2. Gewünschtes Plugin aus der Liste auswählen und installieren
-3. Navigationslink wird automatisch gesetzt (falls im Plugin enthalten)
-4. Plugin über den entsprechenden Adminbereich konfigurieren (`admin_[plugin]`)
-5. Sprachdateien bei Bedarf anpassen (`/language/de.php`, `en.php` etc.)
+- [Official website](https://www.nexpell.de/)
+- [German site](https://www.nexpell.de/de/)
+- [English site](https://www.nexpell.de/en/)
+- [Italian site](https://www.nexpell.de/it/)
+- [Support forum](https://www.nexpell.de/de/forum)
 
----
-
-## 💡 Besonderheiten
-
-- Alle Plugins folgen einem einheitlichen Coding-Standard.
-- CSS und JS (sofern nötig) befinden sich im Plugin-Ordner.
-- Viele Plugins unterstützen die neue `Template`-Engine mit `{if}`, `{foreach}` etc.
-- Unterstützung für Multisite-Setups ist vorgesehen.
-
----
-
-## 📜 Lizenz
-
-Dieses Projekt steht unter der **GNU General Public License v3.0**.  
-Siehe `LICENSE.md` für vollständige Lizenzinformationen.
-
----
-
-## 🤝 Mitwirken
-
-Wir freuen uns über jede Hilfe:
-- Bugreports oder Verbesserungsvorschläge als [Issue](https://github.com/nexpell/nexpell-plugins/issues)
-- Pull Requests mit neuen Features oder Fixes
-- Sprachübersetzungen (EN, IT, weitere)
-
----
-
-## 🔗 Weiterführende Links
-
-- [nexpell Hauptrepo](https://github.com/nexpell/nexpell)
-- [Offizielle Website](https://www.nexpell.org)
-- [Dokumentation (in Arbeit)](https://www.nexpell.org/doku/)
-
----
-
-© 2025 nexpell Development Team
+Current screenshots will be added after a fresh browser capture of the live site is available; no historical image is presented as a current screenshot.
