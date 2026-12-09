@@ -24,5 +24,3 @@ This repository currently has no repository-wide license declaration. Check the 
 - [English site](https://www.nexpell.de/en/)
 - [Italian site](https://www.nexpell.de/it/)
 - [Support forum](https://www.nexpell.de/de/forum)
-
-Current screenshots will be added after a fresh browser capture of the live site is available; no historical image is presented as a current screenshot.
