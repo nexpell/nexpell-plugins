@@ -19,8 +19,6 @@ This repository currently has no repository-wide license declaration. Check the 
 
 ## Links
 
-- [Official website](https://www.nexpell.de/)
-- [German site](https://www.nexpell.de/de/)
-- [English site](https://www.nexpell.de/en/)
-- [Italian site](https://www.nexpell.de/it/)
+- [Official website](https://www.nexpell.de/de/)
 - [Support forum](https://www.nexpell.de/de/forum)
+- [Documentation wiki](https://www.nexpell.de/de/wiki)
